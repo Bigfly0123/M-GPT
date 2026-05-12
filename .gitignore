@@ -1,0 +1,48 @@
+# 权重文件
+*.pth
+*.ckpt
+*.h5
+*.weights
+*.bin
+*.safetensors
+
+# 数据文件
+data/
+dataset/
+datasets/
+*.jsonl
+*.parquet
+*.csv
+*.txt
+*.pkl
+*.pickle
+
+# 结果文件
+results/
+output/
+outputs/
+logs/
+runs/
+
+# 模型缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+.venv/
+.env/
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 其他
+.DS_Store
+Thumbs.db
+*.log
